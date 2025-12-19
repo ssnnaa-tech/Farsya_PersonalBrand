@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="128" height="128" viewBox="0 0 128 128" xmlns="http://www.w3.org/2000/svg">
+  <!-- Body -->
+  <ellipse cx="64" cy="80" rx="36" ry="40" fill="#444" stroke="#fff" stroke-width="2"/>
+  
+  <!-- Wings -->
+  <ellipse cx="28" cy="80" rx="12" ry="28" fill="#555"/>
+  <ellipse cx="100" cy="80" rx="12" ry="28" fill="#555"/>
+
+  <!-- Head -->
+  <circle cx="64" cy="40" r="28" fill="#444" stroke="#fff" stroke-width="2"/>
+  
+  <!-- Eyes -->
+  <circle cx="52" cy="36" r="10" fill="#fff"/>
+  <circle cx="76" cy="36" r="10" fill="#fff"/>
+  <circle cx="52" cy="36" r="4" fill="#000"/>
+  <circle cx="76" cy="36" r="4" fill="#000"/>
+  
+  <!-- Beak -->
+  <polygon points="60,48 68,48 64,56" fill="#ffcc00" stroke="#000" stroke-width="1"/>
+
+  <!-- Feet -->
+  <rect x="52" y="112" width="6" height="12" fill="#ffcc00"/>
+  <rect x="70" y="112" width="6" height="12" fill="#ffcc00"/>
+</svg>
